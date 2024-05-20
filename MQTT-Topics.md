@@ -18,13 +18,13 @@ Change the brightness level (0 to 255)
 ### `{name of the light}/light/brightness/get`
 Request brightness report 
 
-### `{name of the light}/max_level"
+### `{name of the light}/max_level`
 Set the maximum level of the lamp (0 to 255)
 
-### `{name of the light}/min_level"
+### `{name of the light}/min_level`
 Set the minimum level of the lamp (0 to 255)
 
-### `{name of the light}/physical_minimum"
+### `{name of the light}/physical_minimum`
 Set the physical minimum level of the lamp (0 to 255) - any value below this is actually an OFF action
 
 ## Daemon Operations
